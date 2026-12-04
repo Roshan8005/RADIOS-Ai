@@ -1,0 +1,6 @@
+{
+  "name": "RadDraft AI",
+  "description": "AI-Assisted Radiology Preliminary Reporting & Film Documentation Prototype with diagnostic image enhancement, Gemini multimodal analysis, and verifiable hospital-grade A4 PDF export.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
