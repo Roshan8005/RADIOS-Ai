@@ -1,21 +1,26 @@
 # RADIOS-Ai
 
-AI-assisted radiology reporting workspace built with React, TypeScript, and Vite.
+AI-assisted radiology preliminary reporting & film documentation workspace prototype built with React, TypeScript, and Vite.
+
+[![Open Live Demo](https://img.shields.io/badge/Live%20Demo-Open%20Now-06b6d4?style=for-the-badge)](https://roshan8005.github.io/RADIOS-Ai/)
 
 [![CI](https://github.com/Roshan8005/RADIOS-Ai/actions/workflows/ci.yml/badge.svg)](https://github.com/Roshan8005/RADIOS-Ai/actions/workflows/ci.yml)
+[![Deploy Pages](https://github.com/Roshan8005/RADIOS-Ai/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/Roshan8005/RADIOS-Ai/actions/workflows/deploy-pages.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+> **Disclaimer:** RADIOS-Ai is an experimental UI/workflow prototype for clinical decision-support exploration and educational use only. It is **not** a certified medical or diagnostic device; all findings must be reviewed and verified by a qualified radiologist.
 
 ## Why This Exists
 
-Radiology reporting requires clarity, speed, and clinician control. RADIOS-Ai explores clean, responsive structured-reporting interfaces that keep the radiologist in full command of the final diagnostic report.
+Radiology reporting requires clarity, speed, and clinician control. RADIOS-Ai explores clean, responsive structured-reporting interfaces that keep the radiologist in full command of the final diagnostic report with zero browser PII storage.
 
 ## What Works Today
 
-**Status:** Beta / Active
+**Status:** Beta / Prototype ([Live Demo](https://roshan8005.github.io/RADIOS-Ai/))
 
-- React 19 + TypeScript + Tailwind CSS v4 frontend (`src/`) with Express (`server.ts`) and `@google/genai` integration.
+- React 19 + TypeScript + Tailwind CSS v4 frontend (`src/`) with sample X-ray/MRI film presets, contrast/inversion film viewer, structured preliminary report draft, and printable A4 film export.
 - Clean TypeScript typecheck (`npm run lint`) and production Vite bundle (`npm run build`).
-- Automated GitHub Actions CI verifying `npm ci`, `npm run lint`, and `npm run build`.
+- Automated GitHub Actions `CI` and `Deploy Pages`.
 
 ## Quick Start
 
@@ -23,7 +28,7 @@ Radiology reporting requires clarity, speed, and clinician control. RADIOS-Ai ex
 git clone https://github.com/Roshan8005/RADIOS-Ai.git
 cd RADIOS-Ai
 npm ci
-cp .env.example .env   # add your own API key if testing AI features
+cp .env.example .env   # optional, only if testing Express/Gemini server routes
 npm run lint
 npm run build
 npm run dev
